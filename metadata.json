@@ -1,0 +1,8 @@
+{
+  "name": "Meet Accessibility Suite",
+  "description": "A Google Meet extension simulation providing real-time speech-to-text, gesture recognition insights via Gemini, and accessibility tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
